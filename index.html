@@ -351,6 +351,9 @@ html.skymode footer{border-color:var(--line)}
 .powerup .toon{animation:shake .08s linear infinite}
 @keyframes shake{25%{transform:translate(1px,-1px)}75%{transform:translate(-1px,1px)}}
 html.skymode{--aura:#ffb547}html.hacker{--aura:#00ff66}
+.hero{grid-template-columns:minmax(0,1fr)!important;min-height:auto!important;padding:110px 0 70px!important;max-width:880px}
+.hero h1{font-size:clamp(42px,6.4vw,80px)}
+.hero .stats{max-width:640px}
 </style>
 </head>
 <body>
@@ -374,8 +377,8 @@ html.skymode{--aura:#ffb547}html.hacker{--aura:#00ff66}
       <h1><span class="glitch" data-t="I build cloud">I build cloud</span> systems that <span class="typed" id="typed">keep moving</span><span class="caret"></span></h1>
       <p class="lead">I'm Shreyas Khajindar, a DevOps &amp; Cloud Engineer with 3+ years of hands-on experience in AWS infrastructure, CI/CD, containers and automation. MSc in Cloud Computing, National College of Ireland.</p>
       <div class="ctas">
-        <button class="btn pri" id="watch">▶ Watch my intro</button>
-        <a class="btn" href="#projects">See my projects</a>
+        <a class="btn pri" href="#projects">See my projects</a>
+        <a class="btn" href="#terminal">Try the terminal</a>
       </div>
       <div class="stats">
         <div class="stat"><b data-count="3" data-suf="+">0</b><span>Years in production</span></div>
@@ -384,110 +387,6 @@ html.skymode{--aura:#ffb547}html.hacker{--aura:#00ff66}
       </div>
     </div>
 
-    <div class="player" id="player" aria-label="Video introduction">
-      <video id="vid" src="intro.mp4" playsinline preload="metadata"></video><audio id="vo" src="intro-voice.mp3" preload="auto"></audio>
-      <div class="stage" id="stage">
-        <div class="grid"></div>
-        <div class="me"><svg class="toon" viewBox="0 0 400 480" aria-label="Anime avatar of Shreyas">
-<defs>
-<linearGradient id="skin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6cdb0"/><stop offset="1" stop-color="#e9b18f"/></linearGradient>
-<linearGradient id="coat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a2833"/><stop offset="1" stop-color="#15141b"/></linearGradient>
-<linearGradient id="scarf" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a39380"/><stop offset=".5" stop-color="#8b7c6a"/><stop offset="1" stop-color="#776958"/></linearGradient>
-<linearGradient id="hair" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2128"/><stop offset="1" stop-color="#120d11"/></linearGradient>
-<pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6 6 0" stroke="#5f5345" stroke-width="1" opacity=".35"/></pattern>
-</defs>
-<!-- waving arm (behind body) -->
-<g class="arm2">
-  <path d="M112 392 Q74 318 80 238" fill="none" stroke="url(#coat)" stroke-width="46" stroke-linecap="round"/>
-  <path d="M100 250 Q80 246 60 252" stroke="#3a3845" stroke-width="5" stroke-linecap="round" fill="none"/>
-  <g class="hand2">
-    <rect x="58" y="186" width="42" height="50" rx="18" fill="url(#skin)"/>
-    <rect x="56" y="160" width="10" height="36" rx="5" fill="url(#skin)"/>
-    <rect x="68" y="152" width="10" height="40" rx="5" fill="url(#skin)"/>
-    <rect x="80" y="155" width="10" height="38" rx="5" fill="url(#skin)"/>
-    <rect x="91" y="164" width="9" height="32" rx="4.5" fill="url(#skin)"/>
-    <rect x="96" y="200" width="10" height="28" rx="5" fill="url(#skin)" transform="rotate(-38 101 214)"/>
-    <path d="M66 214 Q79 222 92 214" stroke="#d39a7a" stroke-width="2" fill="none" stroke-linecap="round"/>
-  </g>
-</g>
-<!-- body -->
-<path d="M62 480 C66 390 104 352 160 334 L240 334 C296 352 334 390 338 480 Z" fill="url(#coat)"/>
-<path d="M160 334 L200 440 L240 334 Z" fill="#0d0d12"/>
-<path d="M150 340 L178 400 M250 340 L222 400" stroke="#3a3845" stroke-width="3" fill="none"/>
-<!-- neck -->
-<path d="M178 262 L178 322 Q200 336 222 322 L222 262 Z" fill="#dca283"/>
-<!-- scarf -->
-<path d="M164 322 C148 370 146 430 150 480 L190 480 C186 425 184 372 196 336 Z" fill="url(#scarf)"/>
-<path d="M236 322 C252 370 256 430 252 480 L212 480 C214 425 214 372 204 336 Z" fill="url(#scarf)"/>
-<path d="M164 322 C148 370 146 430 150 480 L190 480 C186 425 184 372 196 336 Z M236 322 C252 370 256 430 252 480 L212 480 C214 425 214 372 204 336 Z" fill="url(#weave)"/>
-<path d="M156 310 Q200 348 244 310 L246 334 Q200 368 154 334 Z" fill="#9c8d7b"/>
-<path d="M156 310 Q200 348 244 310 L246 334 Q200 368 154 334 Z" fill="url(#weave)"/>
-<path d="M150 470 l4 10 M160 470 l2 10 M170 470 l0 10 M180 470 l-1 10 M216 470 l0 10 M226 470 l1 10 M236 470 l2 10 M246 470 l3 10" stroke="#6b5e4f" stroke-width="2"/>
-<!-- head group -->
-<g class="head"><g transform="translate(0 6)">
-  <ellipse cx="134" cy="212" rx="11" ry="17" fill="#e9b18f"/>
-  <ellipse cx="266" cy="212" rx="11" ry="17" fill="#e9b18f"/>
-  <path d="M136 168 Q134 244 174 284 Q200 304 226 284 Q266 244 264 168 Q200 118 136 168 Z" fill="url(#skin)"/>
-  <!-- stubble -->
-  <path d="M160 254 Q170 286 200 296 Q230 286 240 254 Q228 280 200 284 Q172 280 160 254 Z" fill="#5a3d33" opacity=".22"/>
-  <path d="M148 246 Q164 284 200 297 Q236 284 252 246" stroke="#3a2723" stroke-width="3" fill="none" opacity=".3"/>
-  <!-- blush -->
-  <ellipse cx="160" cy="240" rx="13" ry="6" fill="#ff8a8a" opacity=".28"/>
-  <ellipse cx="240" cy="240" rx="13" ry="6" fill="#ff8a8a" opacity=".28"/>
-  <!-- brows -->
-  <path d="M152 186 Q168 178 186 184" stroke="#1d1518" stroke-width="6" stroke-linecap="round" fill="none"/>
-  <path d="M214 184 Q232 178 248 186" stroke="#1d1518" stroke-width="6" stroke-linecap="round" fill="none"/>
-  <!-- eyes -->
-  <g class="eyes">
-    <ellipse cx="170" cy="214" rx="14" ry="17" fill="#fff"/>
-    <ellipse cx="230" cy="214" rx="14" ry="17" fill="#fff"/>
-    <ellipse cx="171" cy="216" rx="10.5" ry="13.5" fill="#4a2c1c"/>
-    <ellipse cx="229" cy="216" rx="10.5" ry="13.5" fill="#4a2c1c"/>
-    <ellipse cx="171" cy="218" rx="4.5" ry="6" fill="#140b07"/>
-    <ellipse cx="229" cy="218" rx="4.5" ry="6" fill="#140b07"/>
-    <circle cx="167" cy="210" r="3.6" fill="#fff"/><circle cx="225" cy="210" r="3.6" fill="#fff"/>
-    <circle cx="174" cy="222" r="1.6" fill="#fff" opacity=".8"/><circle cx="232" cy="222" r="1.6" fill="#fff" opacity=".8"/>
-    <path d="M155 205 Q170 194 186 204" stroke="#140b07" stroke-width="4" fill="none" stroke-linecap="round"/>
-    <path d="M214 204 Q230 194 245 205" stroke="#140b07" stroke-width="4" fill="none" stroke-linecap="round"/>
-  </g>
-  <!-- glasses -->
-  <rect x="144" y="193" width="52" height="44" rx="21" fill="#cfe3ff" fill-opacity=".08" stroke="#a19eae" stroke-width="2.6"/>
-  <rect x="204" y="193" width="52" height="44" rx="21" fill="#cfe3ff" fill-opacity=".08" stroke="#a19eae" stroke-width="2.6"/>
-  <path d="M196 212 Q200 207 204 212" stroke="#7d7a86" stroke-width="3" fill="none"/>
-  <path d="M146 208 L136 204 M254 208 L264 204" stroke="#7d7a86" stroke-width="3"/>
-  <path d="M154 202 L164 198 M212 202 L222 198" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".55"/>
-  <!-- nose -->
-  <path d="M201 230 Q198 241 194 244 Q199 247 204 245" stroke="#c98d6e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  <!-- moustache -->
-  <path d="M180 256 Q190 249 200 253 Q210 249 220 256 Q210 258 200 257 Q190 258 180 256 Z" fill="#2a1d1c"/>
-  <!-- mouth -->
-  <path class="smile" d="M186 264 Q200 275 214 264" stroke="#8a3c35" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <ellipse class="talkmouth" cx="200" cy="267" rx="8" ry="6" fill="#7a2c2c"/>
-  <!-- hair -->
-  <path d="M124 204 C98 150 118 74 196 60 C266 50 306 104 282 200 C280 188 278 178 270 170 L262 188 C258 166 250 152 236 146 C240 162 236 174 228 182 C224 160 214 148 198 142 C202 160 196 172 184 180 C184 162 176 152 164 148 C168 164 162 178 150 186 C150 172 146 164 138 160 C136 180 132 198 126 218 Z" fill="url(#hair)"/>
-  <path d="M186 64 Q176 50 160 54 Q174 58 178 68 Z M232 62 Q246 52 262 60 Q246 60 240 70 Z" fill="#1a1317"/>
-  <path d="M146 104 Q196 72 252 96" stroke="#4d3c47" stroke-width="5" fill="none" stroke-linecap="round" opacity=".85"/>
-  <path d="M168 90 Q204 76 236 86" stroke="#7a6572" stroke-width="3" fill="none" stroke-linecap="round" opacity=".7"/>
-</g></g>
-</svg>
-</div>
-        <div class="scene" data-s="0"><h3>Hey! I'm Shreyas!</h3><p>DevOps &amp; Cloud Engineer · Dublin, Ireland</p></div>
-        <div class="scene" data-s="1"><h3>3+ years running cloud in production</h3><p>200+ users supported at 99.9% uptime</p></div>
-        <div class="scene" data-s="2"><h3>I automate the boring parts</h3><div class="chips"><i>AWS</i><i style="animation-delay:.1s">Terraform</i><i style="animation-delay:.2s">Docker</i><i style="animation-delay:.3s">Kubernetes</i><i style="animation-delay:.4s">GitHub Actions</i><i style="animation-delay:.5s">Python</i></div></div>
-        <div class="scene" data-s="3"><h3>Releases 40% faster. Fixes 25% quicker.</h3><p>CI/CD pipelines, IaC and incident response</p></div>
-        <div class="scene" data-s="4"><h3>MSc Cloud Computing · NCI Dublin</h3><p>Cloud, DevOps and distributed systems</p></div>
-        <div class="scene" data-s="5"><h3>Let's build something reliable.</h3><p>Open to DevOps, Cloud, Platform &amp; SRE roles</p></div>
-      </div>
-      <span class="rec mono">INTRO · 0:34</span>
-      <div class="caption"><span id="cap"></span></div>
-      <button class="big-play" id="bigplay" aria-label="Play intro"><div><div class="ring"><svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></div>Play my intro (with voice)</div></button>
-      <div class="bar">
-        <button id="pp" aria-label="Play or pause"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" id="ppi"><path d="M8 5v14l11-7z"/></svg></button>
-        <div class="track" id="track"><b id="fill"></b></div>
-        <button id="voice" aria-label="Toggle voiceover" title="Voiceover"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path id="wave" d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></button>
-        <span class="time mono" id="time">0:00 / 0:34</span>
-      </div>
-    </div>
   </div>
 </div>
 
@@ -596,37 +495,6 @@ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.targ
 addEventListener('scroll',()=>{const h=document.documentElement;$('#prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';let cur='';$$('section').forEach(s=>{if(s.getBoundingClientRect().top<120)cur=s.id});$$('.links a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))},{passive:true});
 $$('[data-count]').forEach(el=>{const end=+el.dataset.count,dec=+(el.dataset.dec||0),suf=el.dataset.suf||'';const t0=performance.now()+400;const step=t=>{const k=Math.min(1,Math.max(0,(t-t0)/1600));const v=end*(1-Math.pow(1-k,3));el.textContent=v.toFixed(dec)+suf;if(k<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
 document.addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.card');if(c){const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}});
-
-/* ---------- intro player ---------- */
-const script=[
- {t:0,s:0,c:""},
- {t:1.2,s:0,c:"Hey! I'm Shreyas! A DevOps and Cloud Engineer, right here in Dublin!"},
- {t:5.3,s:1,c:"Over three years running AWS in production! Over 200 users, 99.9% uptime. No excuses!"},
- {t:13.6,s:2,c:"My toolkit? AWS! Terraform! Docker! Kubernetes! GitHub Actions! And Python!"},
- {t:18.5,s:3,c:"I made releases 40% faster, and crushed incident fix times by 25%!"},
- {t:24.2,s:4,c:"I've got a Master's in Cloud Computing from the National College of Ireland!"},
- {t:28.4,s:5,c:"If you need someone who never gives up on reliability... let's build something awesome together!"}];
-const player=$('#player'),vid=$('#vid'),vo=$('#vo');let DUR=34,useVideo=false,audioOK=true,playing=false,cur=0,last=0,lastS=-1,muted=false;
-vid.addEventListener('loadedmetadata',()=>{useVideo=true;player.classList.add('has-video');$('.rec').textContent='INTRO'});
-vo.addEventListener('loadedmetadata',()=>{if(vo.duration&&isFinite(vo.duration))DUR=vo.duration;render()});
-vo.addEventListener('error',()=>{audioOK=false});
-const fmt=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
-const icon=p=>$('#ppi').innerHTML=p?'<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>':'<path d="M8 5v14l11-7z"/>';
-const now=()=>useVideo?vid.currentTime:(audioOK&&vo.readyState>0?vo.currentTime:cur);
-const render=()=>{const d=useVideo?(vid.duration||DUR):DUR,t=now();$('#fill').style.width=Math.min(100,t/d*100)+'%';$('#time').textContent=fmt(t)+' / '+fmt(d);
- if(!useVideo){let k=0;script.forEach((x,i)=>{if(t>=x.t)k=i});if(k!==lastS){lastS=k;$$('.scene').forEach(s=>s.classList.toggle('show',+s.dataset.s===script[k].s));$('#cap').textContent=script[k].c}player.classList.toggle('powerup',playing&&t<5.2);player.classList.toggle('waving',playing&&t>=1.1&&t<5.2)}};
-const loop=ts=>{if(!playing)return;if(!(audioOK&&vo.readyState>0)){cur+=(ts-last)/1000;last=ts;if(cur>=DUR){cur=DUR;pause();render();return}}render();requestAnimationFrame(loop)};
-const play=()=>{player.classList.add('started','playing');playing=true;icon(true);if(useVideo){vid.play().catch(()=>{});return}
- if(audioOK){if(vo.ended)vo.currentTime=0;vo.muted=muted;vo.play().catch(()=>{audioOK=false})}else if(cur>=DUR)cur=0;
- lastS=-1;last=performance.now();requestAnimationFrame(loop)};
-const pause=()=>{playing=false;player.classList.remove('playing');icon(false);if(useVideo)vid.pause();else vo.pause()};
-vo.addEventListener('ended',()=>{pause();render()});
-vid.addEventListener('timeupdate',render);vid.addEventListener('ended',pause);
-$('#bigplay').onclick=play;$('#pp').onclick=()=>playing?pause():play();
-$('#watch').onclick=()=>{player.scrollIntoView({behavior:'smooth',block:'center'});play()};
-$('#track').onclick=e=>{const r=e.currentTarget.getBoundingClientRect(),k=(e.clientX-r.left)/r.width;if(useVideo)vid.currentTime=k*(vid.duration||0);else{if(audioOK&&vo.readyState>0)vo.currentTime=k*DUR;cur=k*DUR;lastS=-1;render()}};
-$('#voice').onclick=()=>{muted=!muted;vo.muted=muted;if(useVideo)vid.muted=muted;$('#wave').style.opacity=muted?.25:1};
-render();
 
 /* ---------- terminal ---------- */
 const out=$('#tout'),tin=$('#tin'),tb=$('#tbody');let hist=[],hi=0;
